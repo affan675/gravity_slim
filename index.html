@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='50%25' r='50%25'%3E%3Cstop offset='0%25' stop-color='%23ffffff'/%3E%3Cstop offset='50%25' stop-color='%23ff1493'/%3E%3Cstop offset='100%25' stop-color='transparent'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='12' fill='url(%23g)'/%3E%3Ccircle cx='26' cy='10' r='3' fill='%2300f0ff'/%3E%3C/svg%3E">
+    <title>Gravity Sim Sandbox</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <canvas id="simCanvas"></canvas>
+    
+    <div class="ui-overlay">
+        <h1>Gravity Sim</h1>
+        <div class="controls">
+            <p><span class="key">Left-Click</span> Spawn Particle</p>
+            <p><span class="key">Shift + Click</span> Anchor Fixed Sun</p>
+            <p><span class="key">R</span> Reset Simulation</p>
+            <p><span class="key">T</span> Toggle Trails: <span id="trailStatus" class="status active">ON</span></p>
+        </div>
+    </div>
+
+    <script type="module" src="scripts/app.js"></script>
+</body>
+</html>
